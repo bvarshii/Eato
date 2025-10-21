@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "196916129025",
+    "project_id": "eato-624d8",
+    "storage_bucket": "eato-624d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196916129025:android:403cae0c4eb79fc4fc3f00",
+        "android_client_info": {
+          "package_name": "com.example.eato"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCp7cJeaYyUEVVMhcSz6bZErspWPSaca70"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
